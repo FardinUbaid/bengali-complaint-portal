@@ -1,0 +1,46 @@
+<div class="p-6 max-w-4xl mx-auto bg-white rounded-2xl shadow-md space-y-6" [formGroup]="form">
+
+  <!-- 1. Anonymous Toggle -->
+  <label class="flex items-center gap-3">
+    <input type="checkbox" formControlName="anonymous" class="w-5 h-5 rounded" />
+    <span class="font-medium text-gray-700">Anonymous</span>
+  </label>
+
+  <!-- 2. Map Section -->
+  <div class="space-y-2">
+    <div class="bg-gray-200 h-48 rounded flex items-center justify-center text-gray-500">
+      MAP PLACEHOLDER
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <input type="text" placeholder="Latitude" formControlName="latitude" class="border p-2 rounded w-full" />
+      <input type="text" placeholder="Longitude" formControlName="longitude" class="border p-2 rounded w-full" />
+    </div>
+  </div>
+
+  <!-- 3. Administrative Selection -->
+  <div class="grid grid-cols-2 gap-4">
+    <select formControlName="union" class="border p-2 rounded w-full">
+      <option value="">Select Union</option>
+      <option value="union1">Union 1</option>
+      <option value="union2">Union 2</option>
+    </select>
+    <select formControlName="ward" class="border p-2 rounded w-full">
+      <option value="">Select Ward</option>
+      <option value="ward1">Ward 1</option>
+      <option value="ward2">Ward 2</option>
+    </select>
+  </div>
+
+  <!-- 4. Village Input -->
+  <input type="text" placeholder="Village Name" formControlName="village" class="border p-2 rounded w-full" />
+
+  <!-- 5. Descriptive Address -->
+  <textarea placeholder="Descriptive Address" formControlName="address" class="border p-2 rounded w-full" rows="3"></textarea>
+
+  <!-- 6. Date & Time -->
+  <div class="grid grid-cols-2 gap-4">
+    <input type="date" formControlName="occurrenceDate" class="border p-2 rounded w-full" />
+    <input type="time" formControlName="occurrenceTime" class="border p-2 rounded w-full" />
+  </div>
+
+</div>
